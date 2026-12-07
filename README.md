@@ -7,7 +7,7 @@
 [![Nuno Fernandes - LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nunoferna/)
 [![Nuno Fernandes - Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nuno.o.fernandes@outlook.pt)
 
-I’m an **ML Platform Engineer** at **Devoteam** and a **Software Engineering Master’s student** at the **University of Porto**. My current focus lies in architecting enterprise-grade frameworks, automating infrastructure, and building AI-driven solutions.
+I’m a **Platform Engineer** at **Sofico** and a **Master in Software Engineering**. My current focus lies in architecting enterprise-grade frameworks, automating infrastructure, and building AI-driven solutions.
 
 </div>
 
